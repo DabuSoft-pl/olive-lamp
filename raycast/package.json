@@ -27,11 +27,11 @@
     "dev": "ray develop"
   },
   "dependencies": {
-    "@raycast/api": "^2.12.1"
+    "@raycast/api": "^2.14.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "typescript": "^7.0.2"
   }
 }
