@@ -14,6 +14,7 @@ permissions: read-all
 
 jobs:
   analysis:
+    if: github.repository == 'DabuSoft-pl/olive-lamp'
     runs-on: ubuntu-latest
     permissions:
       security-events: write

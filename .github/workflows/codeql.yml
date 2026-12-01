@@ -20,6 +20,7 @@ permissions:
 jobs:
   analyze:
     name: Analyze (actions)
+    if: github.repository == 'DabuSoft-pl/olive-lamp'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
