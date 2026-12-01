@@ -6,7 +6,7 @@ github.com/DabuSoft-pl/olivetin-lamp). Swift 6 (strict concurrency), SwiftUI `Me
 English with a Polish translation (String Catalog `Lamp/Localizable.xcstrings`); code, commits and docs are English.
 Bundle `pl.dabusoft.olivelamp`, product "Olive Lamp.app" (XcodeGen target and scheme `OliveLamp`); sources stay in
 `Lamp/` and `Packages/LampKit`. Data: `~/Library/Application Support/Olive Lamp/servers.json`, Keychain service
-`pl.dabusoft.olivelamp.credentials`. Repo github.com/DabuSoft-pl/olive-lamp (private for now, to be made public).
+`pl.dabusoft.olivelamp.credentials`. Repo github.com/DabuSoft-pl/olive-lamp (public).
 
 ## Architecture (Clean Architecture, as in Tendbar)
 
