@@ -1,5 +1,10 @@
 # Olive Lamp
 
+> [!IMPORTANT]
+> **Olive Lamp is discontinued** (December 2026) and this repository is archived. 1.0.4 is the last version: it stays
+> available for download, but gets no fixes or updates, so a future OliveTin or macOS release may break it.
+> The code is MIT licensed: feel free to fork it.
+
 Your [OliveTin](https://www.olivetin.app) in the macOS menu bar: run its actions, follow a running one, see the state
 of your machines or containers, and get a notification when something fails.
 
